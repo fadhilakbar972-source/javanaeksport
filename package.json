@@ -1,0 +1,7 @@
+{
+  "name": "javana-export-admin-protection",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Server-side admin gate for JAVANA EXPORT on Vercel",
+  "scripts": {"dev": "vercel dev"}
+}
